@@ -1,0 +1,31 @@
+{
+  "name": "chrono-forum",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "worker": "ts-node --project tsconfig.worker.json worker/worker.ts",
+    "prisma": "prisma"
+  },
+  "dependencies": {
+    "@prisma/client": "5.5.0",
+    "bullmq": "1.79.0",
+    "ioredis": "5.3.2",
+    "next": "14.3.1",
+    "node-fetch": "3.3.2",
+    "pg": "8.12.1",
+    "prisma": "5.5.0",
+    "react": "18.3.2",
+    "react-dom": "18.3.2",
+    "uuid": "9.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "22.2.1",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "ts-node": "10.9.1",
+    "typescript": "5.5.3"
+  }
+}

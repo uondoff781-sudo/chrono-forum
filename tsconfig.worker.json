@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "outDir": "dist-worker",
+    "noEmit": false
+  },
+  "include": ["worker/**/*.ts", "lib/**/*.ts"]
+}
